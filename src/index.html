@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="meta.title">Banu Baimakhan — personal website</title>
+  <meta name="description" data-i18n-attr="content:meta.description" content="Personal website of Banu Baimakhan, KBTU student: education, subjects, activities, projects and plans.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230f6e6e'/%3E%3Ctext x='16' y='22' font-size='18' text-anchor='middle' fill='white' font-family='Arial'%3EB%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/style.css?v=5">
+  <script src="js/content.js?v=5" defer></script>
+  <script src="js/main.js?v=5" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="ui.skip">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#intro" data-i18n="ui.brand">Banu Baimakhan</a>
+
+      <div class="lang-switch" role="group" data-i18n-attr="aria-label:ui.langGroup" aria-label="Choose language">
+        <button type="button" class="lang-btn" data-testid="lang-kk" data-lang="kk" lang="kk" aria-pressed="false">KZ</button>
+        <button type="button" class="lang-btn" data-testid="lang-ru" data-lang="ru" lang="ru" aria-pressed="false">RU</button>
+        <button type="button" class="lang-btn" data-testid="lang-en" data-lang="en" lang="en" aria-pressed="true">EN</button>
+      </div>
+
+      <button type="button" class="menu-btn" data-testid="menu" aria-expanded="false" aria-controls="site-nav">
+        <span class="menu-icon" aria-hidden="true"></span>
+        <span class="visually-hidden" data-i18n="ui.menu">Menu</span>
+      </button>
+
+      <nav id="site-nav" class="site-nav" data-i18n-attr="aria-label:ui.navLabel" aria-label="Main navigation">
+        <ul>
+          <li><a href="#education" data-i18n="nav.education">Education</a></li>
+          <li><a href="#subjects" data-i18n="nav.subjects">Subjects</a></li>
+          <li><a href="#skills" data-i18n="nav.skills">Skills</a></li>
+          <li><a href="#activities" data-i18n="nav.activities">Experience</a></li>
+          <li><a href="#projects" data-i18n="nav.projects">Projects</a></li>
+          <li><a href="#plans" data-i18n="nav.plans">Plans</a></li>
+          <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="intro" data-section="intro" class="hero">
+      <div class="container">
+        <p class="eyebrow" data-i18n="intro.eyebrow">KBTU student · Almaty</p>
+        <h1 data-i18n="intro.title">Hi! I'm Banu.</h1>
+        <p class="lead" data-i18n="intro.text">I write code, launch my own projects and help children get into strong schools.</p>
+        <p class="lead-sub" data-i18n="intro.sub">Third-year Information Systems student at KBTU.</p>
+        <p class="hero-links">
+          <a class="btn" href="#projects" data-i18n="intro.cta1">See my projects</a>
+          <a class="btn btn-ghost" href="#contact" data-i18n="intro.cta2">Contact me</a>
+        </p>
+        <dl class="stats" data-i18n-list="intro.stats" data-render="stats"></dl>
+      </div>
+    </section>
+
+    <section id="education" data-section="education" aria-labelledby="h-education">
+      <div class="container">
+        <h2 id="h-education"><span class="h-icon" aria-hidden="true">🎓</span> <span data-i18n="education.title">Education</span></h2>
+        <ol class="timeline" data-i18n-list="education.items" data-render="timeline"></ol>
+      </div>
+    </section>
+
+    <section id="subjects" data-section="subjects" aria-labelledby="h-subjects">
+      <div class="container">
+        <h2 id="h-subjects"><span class="h-icon" aria-hidden="true">📚</span> <span data-i18n="subjects.title">Completed subjects</span></h2>
+        <p class="section-note" data-i18n="subjects.note">The courses that turned me into a developer.</p>
+        <div class="cards" data-i18n-list="subjects.items" data-render="cards"></div>
+      </div>
+    </section>
+
+    <section id="skills" data-section="skills" aria-labelledby="h-skills">
+      <div class="container">
+        <h2 id="h-skills"><span class="h-icon" aria-hidden="true">🌍</span> <span data-i18n="skills.title">Skills and languages</span></h2>
+        <div class="tag-groups" data-i18n-list="skills.items" data-render="tags"></div>
+        <p class="section-note" data-i18n="skills.note">I speak four languages, so I easily work with different people and teams.</p>
+      </div>
+    </section>
+
+    <section id="activities" data-section="activities" aria-labelledby="h-activities">
+      <div class="container">
+        <h2 id="h-activities"><span class="h-icon" aria-hidden="true">🚀</span> <span data-i18n="activities.title">Experience</span></h2>
+        <ol class="timeline" data-i18n-list="activities.items" data-render="timeline"></ol>
+        <h3 class="sub-heading" data-i18n="activities.hobbiesTitle">Outside study and work</h3>
+        <div class="cards" data-i18n-list="activities.hobbies" data-render="cards"></div>
+      </div>
+    </section>
+
+    <section id="projects" data-section="projects" aria-labelledby="h-projects">
+      <div class="container">
+        <h2 id="h-projects"><span class="h-icon" aria-hidden="true">✨</span> <span data-i18n="projects.title">Projects</span></h2>
+        <div class="cards" data-i18n-list="projects.items" data-render="cards"></div>
+      </div>
+    </section>
+
+    <section id="plans" data-section="plans" aria-labelledby="h-plans">
+      <div class="container">
+        <h2 id="h-plans"><span class="h-icon" aria-hidden="true">🎯</span> <span data-i18n="plans.title">Future plans</span></h2>
+        <ol class="plans-list" data-i18n-list="plans.items" data-render="list"></ol>
+      </div>
+    </section>
+
+    <section id="contact" data-section="contact" aria-labelledby="h-contact">
+      <div class="container narrow">
+        <h2 id="h-contact" data-i18n="contact.title">Contact</h2>
+        <p data-i18n="contact.text">The easiest way to reach me is by email. Fill in the form and choose how to send the prepared email: your mail app or Gmail. Nothing is stored on this website.</p>
+        <ul class="contact-list">
+          <li><span aria-hidden="true">✉</span> <a class="email-link" data-contact-email href="mailto:banubajmahan35@gmail.com">banubajmahan35@gmail.com</a></li>
+          <li><span aria-hidden="true">➤</span> <a class="email-link" href="https://t.me/b_banuuu" target="_blank" rel="noopener noreferrer">Telegram: @b_banuuu</a></li>
+        </ul>
+
+        <form id="contact-form" class="contact-form" novalidate>
+          <div class="field">
+            <label for="cf-name" data-i18n="form.name">Your name</label>
+            <input id="cf-name" name="name" type="text" maxlength="80" autocomplete="name" required aria-describedby="cf-name-err">
+            <p class="field-error" id="cf-name-err" aria-live="polite"></p>
+          </div>
+          <div class="field">
+            <label for="cf-email" data-i18n="form.email">Your email</label>
+            <input id="cf-email" name="email" type="email" maxlength="120" autocomplete="email" required aria-describedby="cf-email-err">
+            <p class="field-error" id="cf-email-err" aria-live="polite"></p>
+          </div>
+          <div class="field">
+            <label for="cf-message" data-i18n="form.message">Message</label>
+            <textarea id="cf-message" name="message" rows="5" maxlength="1000" required aria-describedby="cf-message-err"></textarea>
+            <p class="field-error" id="cf-message-err" aria-live="polite"></p>
+          </div>
+          <button type="submit" class="btn" data-i18n="form.submit">Prepare email</button>
+          <p class="form-status" id="cf-status" role="status" aria-live="polite"></p>
+          <p class="form-choices" id="cf-choices" hidden></p>
+        </form>
+      </div>
+    </section>
+
+    <section id="privacy" data-section="privacy" aria-labelledby="h-privacy">
+      <div class="container narrow">
+        <h2 id="h-privacy" data-i18n="privacy.title">Privacy</h2>
+        <p data-i18n="privacy.text">This site itself sets no cookies and uses no analytics or tracking; the free hosting provider may set a technical cookie for bot protection. Only your language choice is saved in your browser. The contact form does not send or store data: it only prepares an email that you send yourself from your mail app or Gmail. I do not publish my phone number, address, grades or documents here.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p><span data-i18n="footer.text">© 2026 Banu Baimakhan. Built for KBTU Software Engineering, TSIS #01.</span></p>
+      <p><a href="#intro" data-i18n="footer.top">Back to top</a></p>
+    </div>
+  </footer>
+
+  <noscript>
+    <p class="noscript">JavaScript is off, so the site is shown in English only. / JavaScript өшірулі, сайт тек ағылшынша көрсетіледі. / JavaScript выключен, сайт показан только на английском.</p>
+  </noscript>
+</body>
+</html>
