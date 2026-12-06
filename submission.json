@@ -1,0 +1,22 @@
+{
+  "student_id": "24B031673",
+  "full_name": "Banu Baimakhan",
+  "group": "Thu, 14 - 17",
+  "site_url": "https://banu24b031673.free.nf/",
+  "repo_url": "https://github.com/banubajmahan35-art/tsis01-24B031673",
+  "release_tag": "v1.0",
+  "vibe_platform": "Claude (claude.ai)",
+  "vibe_project_url": "https://claude.ai/share/34790cbd-7ec6-4ffc-8b6e-728c7be0245f",
+  "languages": [
+    "kk",
+    "ru",
+    "en"
+  ],
+  "has_auth": false,
+  "known_limitations": [
+    "Without JavaScript only the English text is shown",
+    "Contact form prepares an email for the visitor's mail app or Gmail; nothing is sent from the server",
+    "Free InfinityFree hosting has daily limits and may show a short browser check on first visit",
+    "Tested in Chrome (desktop, automated) and Safari (iPhone); not tested in Firefox"
+  ]
+}
