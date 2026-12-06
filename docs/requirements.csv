@@ -1,0 +1,40 @@
+id,type,parent,text,priority,iteration
+FR-01,FR,,Visitor can switch language (kk / ru / en) on every main page,high,1
+FR-02,FR,,Switching language translates all text and updates the html lang attribute and page title,high,1
+FR-03,FR,,The chosen language is remembered in the browser and can be set with ?lang= in the URL,medium,2
+FR-04,FR,,Home section shows a short introduction and a clear language selector,high,1
+FR-05,FR,,Education section shows KBTU and major and previous high school,high,1
+FR-06,FR,,Subjects section lists completed subjects with accurate descriptions,high,1
+FR-07,FR,,Activities section shows hobbies achievements and extracurricular activities,high,1
+FR-08,FR,,Projects section shows projects or evidence of skills with links only when safe to publish,high,1
+FR-09,FR,,Plans section shows future study or career plans,medium,1
+FR-10,FR,,Contact section offers an email address and a validated contact form that prepares an email to send from the mail app or Gmail,medium,2
+FR-11,FR,,Privacy section explains what data the site stores and what is not published,high,1
+FR-13,FR,,Skills section lists programming tools and spoken languages,medium,2
+FR-12,FR,,Navigation menu links to every section and collapses into a menu button on mobile,high,1
+NFR-01,NFR,,Responsiveness: layout works from 375 px to 1920 px wide with no horizontal scrolling,high,1
+NFR-02,NFR,,Usability: any section is reachable in at most 2 clicks or taps from any place on the page,medium,1
+NFR-03,NFR,,Accessibility: semantic HTML and alt text on every image and visible focus and labelled form fields and skip link,high,2
+NFR-04,NFR,,Privacy: no phone number home address grades documents or private photos; no cookies or analytics,high,1
+NFR-05,NFR,,Security: site served only over HTTPS; no http:// assets; no secrets in the repository; form input validated,high,2
+NFR-06,NFR,,Performance: no external libraries; total page weight under 300 KB; loads in under 2 s on a mobile connection,medium,2
+NFR-07,NFR,,Maintainability: all text in one content file (js/content.js) with identical keys for kk ru en checked by a script,medium,2
+NFR-08,NFR,,Compatibility: works in current Chrome Firefox Safari and Edge on desktop and mobile; UTF-8 renders Kazakh letters,high,2
+US-01,US,FR-01,As a Kazakh-speaking visitor I want to read the site in Kazakh so that I understand everything in my language,high,1
+AC-01,AC,US-01,"Given any section of the page, When I press KZ, Then all text is in Kazakh and html lang is kk",high,1
+US-02,US,FR-01,As a Russian-speaking visitor I want to read the site in Russian,high,1
+AC-02,AC,US-02,"Given any section of the page, When I press RU, Then all text is in Russian and html lang is ru",high,1
+US-03,US,FR-02,As an international visitor (e.g. a recruiter) I want to read the site in English,high,1
+AC-03,AC,US-03,"Given any section of the page, When I press EN, Then all text is in English and html lang is en",high,1
+US-04,US,FR-03,As a returning visitor I want the site to remember my language so that I do not choose it again,medium,2
+AC-04,AC,US-04,"Given I chose RU before, When I reload the page, Then the page opens in Russian",medium,2
+US-05,US,FR-12,As a mobile visitor I want a compact menu so that I can move between sections on a small screen,high,1
+AC-05,AC,US-05,"Given a 375 px wide screen, When I open the menu and tap Projects, Then the page scrolls to Projects and the menu closes",high,1
+AC-06,AC,NFR-01,"Given a 375 px wide screen, When I scroll through every section, Then there is no horizontal scrolling",high,1
+US-06,US,FR-10,As a visitor I want to contact the owner without seeing her phone number or address,medium,2
+AC-07,AC,US-06,"Given the contact form, When I submit it with an empty or invalid email, Then an error message in the current language is shown and nothing is sent",medium,2
+AC-08,AC,US-06,"Given a valid form, When I submit it, Then I see buttons to open the prepared email in my mail app or in Gmail",medium,2
+US-07,US,FR-05,As a teacher I want to see the student's education subjects and plans so that I can assess the profile quickly,high,1
+AC-09,AC,US-07,"Given the home page, When I use the menu links Education Subjects and Plans, Then each section opens and shows real non-placeholder content",high,1
+US-08,US,NFR-03,As a keyboard or screen-reader user I want to navigate the site without a mouse,medium,2
+AC-10,AC,US-08,"Given the home page, When I press Tab, Then a Skip to content link appears and all buttons links and fields get a visible focus outline",medium,2

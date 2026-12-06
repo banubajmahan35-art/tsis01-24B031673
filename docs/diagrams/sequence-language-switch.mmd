@@ -1,0 +1,18 @@
+%% Sequence diagram: visitor switches the language
+sequenceDiagram
+    actor V as Visitor
+    participant B as Language button (data-testid=lang-xx)
+    participant M as main.js
+    participant C as content.js (SITE_CONTENT)
+    participant D as DOM
+    participant L as localStorage
+    V->>B: click "KZ"
+    B->>M: applyLanguage("kk")
+    M->>D: set <html lang="kk">
+    M->>C: read texts for "kk" (fallback to "en" if a key is missing)
+    C-->>M: strings and lists
+    M->>D: replace [data-i18n] text, attributes, lists, <title>
+    M->>D: set aria-pressed on buttons
+    M->>L: save "site-lang" = "kk" (ignored if storage is blocked)
+    M->>D: update URL ?lang=kk (history.replaceState)
+    D-->>V: page shown in Kazakh

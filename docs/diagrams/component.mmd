@@ -1,0 +1,36 @@
+%% Component diagram (shown as a Mermaid class diagram)
+classDiagram
+    class index_html {
+      semantic sections data-section
+      data-i18n keys
+      language buttons data-testid
+    }
+    class content_js {
+      SITE_CONTENT.kk
+      SITE_CONTENT.ru
+      SITE_CONTENT.en
+      SITE_CONTACT_EMAIL
+    }
+    class main_js {
+      applyLanguage(lang)
+      initialLanguage()
+      renderList(node, items)
+      initMenu()
+      initForm()
+    }
+    class style_css {
+      mobile-first layout
+      breakpoints 640px 1000px
+      prefers-reduced-motion
+    }
+    class Browser_storage {
+      localStorage site-lang
+    }
+    class MailApp {
+      mailto link
+    }
+    index_html --> style_css : styled by
+    index_html --> main_js : loads
+    main_js --> content_js : reads texts
+    main_js --> Browser_storage : saves language
+    main_js --> MailApp : opens on valid form

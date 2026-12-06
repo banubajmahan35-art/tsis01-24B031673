@@ -1,0 +1,8 @@
+%% Use cases (Mermaid has no native use-case diagram, so a flowchart is used)
+flowchart LR
+    V([Visitor]) --- UC1((Read site in kk / ru / en))
+    V --- UC2((Browse sections via menu))
+    V --- UC3((Contact owner by email))
+    O([Owner]) --- UC4((Edit content in content.js))
+    O --- UC5((Deploy to InfinityFree over HTTPS))
+    UC3 -.include.-> UC6((Validate form input))
